@@ -108,6 +108,26 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ValidationHelper.cs" />
+    <Compile Include="TextHelper.cs" />
+    <Compile Include="DateHelper.cs" />
+    <Compile Include="NumberHelper.cs" />
+    <Compile Include="SessionHelper.cs" />
+    <Compile Include="MessageHelper.cs" />
+    <Compile Include="SqlHelper.cs" />
+    <Compile Include="ConfigHelper.cs" />
+    <Compile Include="ExportHelper.cs" />
+    <Compile Include="SearchHelper.cs" />
+    <Compile Include="CalcHelper.cs" />
+    <Compile Include="MembershipHelper.cs" />
+    <Compile Include="PaymentHelper.cs" />
+    <Compile Include="LogHelper.cs" />
+    <Compile Include="UiHelper.cs" />
+    <Compile Include="PasswordHelper.cs" />
+    <Compile Include="ReportHelper.cs" />
+    <Compile Include="CommonHelper.cs" />
+    <Compile Include="SortHelper.cs" />
+    <Compile Include="TimeHelper.cs" />
     <Compile Include="Admin_User.cs">
       <SubType>Form</SubType>
     </Compile>
